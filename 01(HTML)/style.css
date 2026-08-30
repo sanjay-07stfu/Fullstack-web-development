@@ -6,3 +6,18 @@ body{
     font-family: sans-serif;
     
 }
+body{
+    background-image: url(https://assets.justinmind.com/wp-content/uploads/2020/02/website-background-design-guide-768x492.png);
+    background-position:top;
+    height: 200vh;
+    width: 400vh;
+}
+.home-page{
+    height: 100vh;
+    width: 200vh;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center
+    
+}
