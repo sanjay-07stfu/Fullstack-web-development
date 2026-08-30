@@ -1,3 +1,30 @@
+*{
+text-align: center;
+}
 body{
-    background-color: blue;
+
+    background-color: #ba0de5ae;
+}
+.sanjay{
+    background-color: aqua;
+}
+span{
+    display:block;
+    background-color: aqua;
+}
+p{
+    background-color: aqua;
+}
+button{
+    background-color: aqua;
+}
+header{
+    background-color: aqua;
+}
+h1{
+    background-color: aqua;
+}
+
+.btn-1:hover {
+  background-color: red;
 }
