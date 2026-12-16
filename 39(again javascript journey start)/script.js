@@ -8,14 +8,14 @@
 
 
 
-let num = undefined 
-console.log(typeof num);
-console.log(typeof (num));
+// let num = undefined 
+// console.log(typeof num);
+// console.log(typeof (num));
 
-convertIntoNumber = Number (num);
-console.log(typeof convertIntoNumber);
+// convertIntoNumber = Number (num);
+// console.log(typeof convertIntoNumber);
 
-console.log(convertIntoNumber);
+// console.log(convertIntoNumber);
 
 // 23 ==> number
 // "23" ==> number
@@ -23,3 +23,5 @@ console.log(convertIntoNumber);
 // "bolean"==> 1/0
 // undifined ==> NaN
 
+// console.log(2 >= 1);
+// 2 > 1 ==> Tru but   2 == 1 ==> false  so overall true false == true  that's why we will get true answer in the  output...
