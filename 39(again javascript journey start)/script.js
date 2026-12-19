@@ -27,3 +27,33 @@
 // 2 > 1 ==> Tru but   2 == 1 ==> false  so overall true false == true  that's why we will get true answer in the  output...
 
 // what is VPN  ==>  besically  vpn is an  private ip address where we can show the another location of ip  address even though i are the another location....
+
+
+// concept of heap and stack primitive datatypes are immutable and  non-primitive datatypes are  mutable  like heap object =====>
+
+
+// stack Example :
+// let name = "sanjay"
+
+// let lastName = name;
+
+// lastName = "yedage"
+// console.log(lastName);
+// console.log(name);
+
+
+// Heap Example :
+
+// let student = {
+//     name: "sanjay",
+//     email : "yedagesanjay8@gmail.com"
+// }
+// let newStudent = student ; 
+
+// newStudent.name = "Yedage"
+
+// console.log(newStudent);
+// console.log(student);
+
+
+
