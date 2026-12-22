@@ -56,4 +56,6 @@
 // console.log(student);
 
 
+// --------------------- Maths Concept -----------------------------
 
+// console.log(Math.floor(Math.random()*10)+1); --------- very imp formula
