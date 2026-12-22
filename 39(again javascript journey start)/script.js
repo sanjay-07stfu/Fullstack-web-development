@@ -59,3 +59,20 @@
 // --------------------- Maths Concept -----------------------------
 
 // console.log(Math.floor(Math.random()*10)+1); --------- very imp formula
+
+
+// ------------------------ Arrays --------------------------------------
+
+// if you update the original array it  will makes changes to original array also
+
+let newArray = ["sanjay", "kunal", "shreayash", 2 , 6, 7];
+let updateArray = newArray ;
+
+updateArray.push("tammim","sarang")
+
+updateArray.pop();
+updateArray.pop();
+
+console.log(updateArray);
+console.log(newArray);
+
