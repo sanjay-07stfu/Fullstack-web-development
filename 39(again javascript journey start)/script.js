@@ -81,3 +81,20 @@
 // const correctArray = newArray.flat(Infinity);
 // console.log(correctArray);
 
+// let duplicateArray = [2,4,5,6,7,7,7];
+
+// WITH LOOP METHOD TO REMOVE duplicateArray :
+
+// const removeDuplicate = []
+
+// for (let index = 0; index < duplicateArray.length; index++) {
+//      if (!removeDuplicate.includes(duplicateArray[index])) {
+//         removeDuplicate.push(duplicateArray[index])
+//      }
+    
+// }
+
+// WITHOUT LOOP METHOD :
+
+// const removeDuplicate = [...new Set(duplicateArray)];
+//  console.log(removeDuplicate);
