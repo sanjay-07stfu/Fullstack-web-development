@@ -65,14 +65,19 @@
 
 // if you update the original array it  will makes changes to original array also
 
-let newArray = ["sanjay", "kunal", "shreayash", 2 , 6, 7];
-let updateArray = newArray ;
+// let newArray = ["sanjay", "kunal", "shreayash", 2 , 6, 7];
+// let updateArray = newArray ;
 
-updateArray.push("tammim","sarang")
+// updateArray.push("tammim","sarang")
 
-updateArray.pop();
-updateArray.pop();
+// updateArray.pop();
+// updateArray.pop();
 
-console.log(updateArray);
-console.log(newArray);
+// console.log(updateArray);
+// console.log(newArray);
+
+// FLAT(Infinity) METHOD :
+// let newArray = [2 , 4 , 6 , 7 , 9 , 9 ,[2 , 5 , 8 ,[7,8,0,3]]]
+// const correctArray = newArray.flat(Infinity);
+// console.log(correctArray);
 
