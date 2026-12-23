@@ -98,3 +98,20 @@
 
 // const removeDuplicate = [...new Set(duplicateArray)];
 //  console.log(removeDuplicate);
+
+// Objects and Symbols 
+
+// const syn1 = Symbol ("sanjay")
+
+// obj1 = {
+//     [syn1] : "sanjay",
+//     "name" : "sanjay yedage",
+//      age  : 19,
+//      email : "yedagesanjay8@gmail.com"
+// }
+
+// console.log(obj1.age); //this methos connot access the name value 
+// console.log(obj1["age"]); // thus is correct method ....
+// console.log(obj1[syn1]); //this is for symbol object access method
+
+
