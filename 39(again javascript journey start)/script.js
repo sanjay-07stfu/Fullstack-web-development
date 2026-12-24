@@ -118,5 +118,15 @@
 // let name = prompt("Enter your name")
 // console.log(`welcome to codeHub ${name}`);
 
+// function newFunction(name) {
+//     console.log(name);
+    
+// }
 
+// console.log(newFunction("sanjay"));
+// console.log(typeof name);
+
+const myFunction = () => {
+    
+}
 
