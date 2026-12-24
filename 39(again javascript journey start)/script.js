@@ -115,3 +115,5 @@
 // console.log(obj1[syn1]); //this is for symbol object access method
 
 
+let name = prompt("Enter your name")
+console.log('welcome to codebase ${name}');
