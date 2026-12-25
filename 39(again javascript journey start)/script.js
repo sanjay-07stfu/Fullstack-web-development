@@ -126,7 +126,20 @@
 // console.log(newFunction("sanjay"));
 // console.log(typeof name);
 
-const myFunction = () => {
-    
-}
+// arrow function :-
+// const myFunction = () => {   
+// }
+
+
+// two EFI function how to write :
+
+// (function  first() {
+//     console.log("first function executed successfully");
+       
+// })(); // here semicoln is most important otherwise the second arrow function will not executed 
+
+// ((name)=>{
+//  console.log(`${name} second function executed successfully`);
+
+// })("sanjay")
 
