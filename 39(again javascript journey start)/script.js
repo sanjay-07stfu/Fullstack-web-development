@@ -143,3 +143,32 @@
 
 // })("sanjay")
 
+// let balance = 1000
+// if (balance > 500) console.log(`Balance is : ${balance}`);
+
+
+
+// if(true){
+//   let name = "sanjay"  
+// }
+
+//  let newName = name
+//      newName = "vikas"
+//  console.log(newName);
+//  console.log(name);
+
+// const myName = prompt ("Enter your name :")
+
+// console.log(`your name is : ${myName}`);
+
+
+const value = BigInt(0n);
+console.log( value);
+
+if(value) {
+    console.log("this is truethy value");    
+}
+else {
+    console.log("this is falsey value");
+    
+}
