@@ -162,13 +162,13 @@
 // console.log(`your name is : ${myName}`);
 
 
-const value = BigInt(0n);
-console.log( value);
+// const value = BigInt(0n);
+// console.log( value);
 
-if(value) {
-    console.log("this is truethy value");    
-}
-else {
-    console.log("this is falsey value");
+// if(value) {
+//     console.log("this is truethy value");    
+// }
+// else {
+//     console.log("this is falsey value");
     
-}
+// }
