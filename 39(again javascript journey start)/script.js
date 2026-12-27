@@ -138,7 +138,7 @@
        
 // })(); // here semicoln is most important otherwise the second arrow function will not executed 
 
-// ((name)=>{
+// ((name
 //  console.log(`${name} second function executed successfully`);
 
 // })("sanjay")
@@ -198,15 +198,15 @@
 
 // while loop : - 
 
-let myArray = ["solo leveling", "one piece" , "one punch man" , "winland saga"];
-let print = 0;
+// let myArray = ["solo leveling", "one piece" , "one punch man" , "winland saga"];
+// let print = 0;
 
-while (print < myArray.length) {
-    if (myArray[print] === "solo leveling") {
-        console.log(`one of the best anime ${myArray[print]}`);
-        continue;     
-    }
-    console.log(`anime : ${myArray[print]}`)
-    print ++ ; 
+// while (print < myArray.length) {
+//     if (myArray[print] === "solo leveling") {
+//         console.log(`one of the best anime ${myArray[print]}`);
+//         continue;     
+//     }
+//     console.log(`anime : ${myArray[print]}`)
+//     print ++ ; 
     
-}
+// }
