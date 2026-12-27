@@ -180,3 +180,33 @@
 //     console.log("var is truethy value");
     
 // }
+
+
+// terniary operator :- 
+
+// let iceCream = 100 ;
+// iceCream >=80 ? console.log("valid") : console.log("invalid");
+
+
+// ?? this one which is either this or that :-  
+
+// let val1;
+
+// val1 = null ?? 20 
+// console.log(val1);
+
+
+// while loop : - 
+
+let myArray = ["solo leveling", "one piece" , "one punch man" , "winland saga"];
+let print = 0;
+
+while (print < myArray.length) {
+    if (myArray[print] === "solo leveling") {
+        console.log(`one of the best anime ${myArray[print]}`);
+        continue;     
+    }
+    console.log(`anime : ${myArray[print]}`)
+    print ++ ; 
+    
+}
