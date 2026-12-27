@@ -91,7 +91,7 @@
 //      if (!removeDuplicate.includes(duplicateArray[index])) {
 //         removeDuplicate.push(duplicateArray[index])
 //      }
-    
+
 // }
 
 // WITHOUT LOOP METHOD :
@@ -120,7 +120,7 @@
 
 // function newFunction(name) {
 //     console.log(name);
-    
+
 // }
 
 // console.log(newFunction("sanjay"));
@@ -135,7 +135,7 @@
 
 // (function  first() {
 //     console.log("first function executed successfully");
-       
+
 // })(); // here semicoln is most important otherwise the second arrow function will not executed 
 
 // ((name
@@ -170,7 +170,7 @@
 // }
 // else {
 //     console.log("this is falsey value");
-    
+
 // }
 
 // most inp question can ask in interviews like tha space in string double cots - " " is truethy value and without space of string is falsy value - "" keep in the mind 
@@ -178,7 +178,7 @@
 // let var1 = "" ;
 // if( var1){
 //     console.log("var is truethy value");
-    
+
 // }
 
 
@@ -208,7 +208,7 @@
 //     }
 //     console.log(`anime : ${myArray[print]}`)
 //     print ++ ; 
-    
+
 // }
 
 
@@ -219,6 +219,36 @@
 // }
 // for (const item in obj) {
 //  console.log(`${item} : ${obj[item]}`);
- 
-    
+
+
 // }
+
+
+// filter method use 
+
+// const students = [
+//     { "id": 1, "name": "Aarav", "age": 19, "marks": 85, "city": "Mumbai", "course": "IT", "passed": true },
+//     { "id": 2, "name": "Priya", "age": 20, "marks": 72, "city": "Pune", "course": "CS", "passed": true },
+//     { "id": 3, "name": "Rohan", "age": 18, "marks": 34, "city": "Mumbai", "course": "IT", "passed": false },
+//     { "id": 4, "name": "Sneha", "age": 21, "marks": 91, "city": "Nashik", "course": "CS", "passed": true },
+//     { "id": 5, "name": "Karan", "age": 19, "marks": 58, "city": "Thane", "course": "IT", "passed": true },
+//     { "id": 6, "name": "Neha", "age": 22, "marks": 28, "city": "Pune", "course": "IT", "passed": false },
+//     { "id": 7, "name": "Vikram", "age": 20, "marks": 66, "city": "Mumbai", "course": "CS", "passed": true },
+//     { "id": 8, "name": "Ananya", "age": 18, "marks": 95, "city": "Thane", "course": "IT", "passed": true },
+//     { "id": 9, "name": "Siddhi", "age": 21, "marks": 45, "city": "Nashik", "course": "CS", "passed": true },
+//     { "id": 10, "name": "Amit", "age": 23, "marks": 39, "city": "Mumbai", "course": "IT", "passed": false }
+// ];
+
+// let userChoice = students.filter((std) => {
+//     // for (const key in std.name) {
+//     //    return std.name[key] == "A"
+//     // }
+//     //  OR  
+//     // return std.name.startsWith("A")
+
+//     // IT students from Mumbai with marks below 50
+
+//     return std.course === "IT" && std.city === "Mumbai" && std.marks < 50 ;
+
+// })
+// console.log(userChoice);
