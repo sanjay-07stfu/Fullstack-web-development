@@ -210,3 +210,15 @@
 //     print ++ ; 
     
 // }
+
+
+// const obj = {
+//     name : "samnjay" ,
+//     age  : 19 ,
+//     course : "IT"
+// }
+// for (const item in obj) {
+//  console.log(`${item} : ${obj[item]}`);
+ 
+    
+// }
