@@ -172,3 +172,11 @@
 //     console.log("this is falsey value");
     
 // }
+
+// most inp question can ask in interviews like tha space in string double cots - " " is truethy value and without space of string is falsy value - "" keep in the mind 
+
+// let var1 = "" ;
+// if( var1){
+//     console.log("var is truethy value");
+    
+// }
