@@ -257,16 +257,29 @@
 
 // -------------------------------------------------------------Advance topic part-2 of lecture-----------------------------------------------------------------------------------------
 
-alert("hey anime world")
+// alert("hey anime world")
  
-const hText = document.querySelector("h1");
-const bodyMod = document.querySelector("body");
+// const hText = document.querySelector("h1");
+// const bodyMod = document.querySelector("body");
 
-bodyMod.style.backgroundColor="black";
-bodyMod.style.color = "white";
+// bodyMod.style.backgroundColor="black";
+// bodyMod.style.color = "white";
 
-bodyMod.style.display="flex flex-colomn justify-center align-items-center"
+// bodyMod.style.display="flex flex-colomn justify-center align-items-center"
 
-hText.style.color = "white";
+// hText.style.color = "white";
+
+
+
+
+const languageEdit = (lang) => {
+    const li = document.createElement("li");
+    li.textContent = lang;
+    const languages = document.querySelector(".languages");
+    languages.appendChild(li);
+};
+
+languageEdit("sanjay");
+languageEdit("python");
 
 
