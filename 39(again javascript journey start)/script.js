@@ -257,5 +257,16 @@
 
 // -------------------------------------------------------------Advance topic part-2 of lecture-----------------------------------------------------------------------------------------
 
+alert("hey anime world")
+ 
+const hText = document.querySelector("h1");
+const bodyMod = document.querySelector("body");
+
+bodyMod.style.backgroundColor="black";
+bodyMod.style.color = "white";
+
+bodyMod.style.display="flex flex-colomn justify-center align-items-center"
+
+hText.style.color = "white";
 
 
