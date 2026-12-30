@@ -272,14 +272,15 @@
 
 
 
-const languageEdit = (lang) => {
-    const li = document.createElement("li");
-    li.textContent = lang;
-    const languages = document.querySelector(".languages");
-    languages.appendChild(li);
-};
+// const languageEdit = (lang) => {
+//     const li = document.createElement("li");
+//     li.textContent = lang;
+//     const languages = document.querySelector(".languages");
+//     languages.appendChild(li);
+// };
 
-languageEdit("sanjay");
-languageEdit("python");
+// languageEdit("sanjay");
+// languageEdit("python");
+
 
 
