@@ -111,7 +111,7 @@
 // }
 
 // console.log(obj1.age); //this methos connot access the name value 
-// console.log(obj1["age"]); // thus is correct method ....
+// console.log(obj1["age"]); // this is correct method ....
 // console.log(obj1[syn1]); //this is for symbol object access method
 
 
@@ -281,6 +281,8 @@
 
 // languageEdit("sanjay");
 // languageEdit("python");
+
+//hey 
 
 
 
